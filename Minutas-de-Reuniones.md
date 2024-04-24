@@ -1,0 +1,1 @@
+(Acá las minutas, con el formato de bitácora que usamos desde 1º año)
