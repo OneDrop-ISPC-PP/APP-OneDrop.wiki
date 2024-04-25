@@ -1,1 +1,6 @@
-(Acá van los nombres de los integrantes del grupo)
+## * [Costa, David] - (https://github.com/DavidCosta92)
+## * [Covaro, Maximiliano Damián] - (https://github.com/maxicovaro)
+## * [Delhugo, Martin Nicolas] - (https://github.com/martin-delhugo)
+## * [Gómez, Daniela Soledad] - (https://github.com/danielasgomez273)
+## * [Paredes, Jimena Alejandra] - (https://github.com/jimepar)
+## * [Ponce, María Elena Haydee] - (https://github.com/hechizera10)
