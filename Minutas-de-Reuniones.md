@@ -54,3 +54,17 @@ Pendientes:
 * Agregar a ProductBacklog los issues que vamos a trabajar en Sprint 1
 
 PRÓXIMA DAILY MIÉRCOLES 24/04 - 22hs
+
+24 de Abril de 2024
+#Minuta - Meet 22/04 | Maximiliano, Martín, Daniel, David, Daniela, Jimena, Elena
+Todos: se socializaron avances del Sprint 0, se corrigieron US y TK
+Se distribuyeron tareas de carga para la Wiki 
+
+Modificar planilla de Product Backlog (primera hoja del Excel) con la US y TK asignadas a cada uno con los criterios sugeridos en:
+https://www.scrummanager.com/blog/2023/03/criterios-de-aceptacion-definicion-y-ejemplos/
+
+Martín y todos: actualizamos el IEE830
+
+PENDIENTES: 
+Subir link del nuevo repo al Foro Grupal “OneDrop”
+(David le queda completar Integrantes, agregar enlaces como UML, diagramas que se usaron el año pasado, hacer cambios en el IEE830)
