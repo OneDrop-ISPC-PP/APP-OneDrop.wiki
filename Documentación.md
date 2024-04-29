@@ -26,6 +26,8 @@ _*Se puede visualizar en el Anexo I del documento IEEE830*_
 
 :small_orange_diamond: **FigJam de UX/UI**
 
+En éste [link](https://www.figma.com/file/nRXLY6bOIZlvhSqIacjufT/OneDrop---SiteMap-2024-(Copy)?type=whiteboard&node-id=1-1281&t=BFbpOEvsToVBQU50-0) se puede consultar el sitemap del proyecto 2024.
+
 En éste [link](https://www.figma.com/file/P8ddNqzvb3Y7mMRowuaC6e/Prototipado---OneDrop?type=whiteboard&node-id=0-1&t=Cj2sR7g6h6gcHpfC-0) se puede acceder al tablero en donde resumimos el trabajo de diseño previo a comenzar a trabajar en el código de la app. Aquí encontraran wireframes de baja y media fidelidad, [userflow](https://drive.google.com/drive/folders/1ANUXfuIqwwncvyIFUOdxqh51cRdqTU3o) y [mapa de arquitectura de información](https://drive.google.com/drive/folders/1ANUXfuIqwwncvyIFUOdxqh51cRdqTU3o). 
 
 :small_orange_diamond: **Figma de Diseño**
