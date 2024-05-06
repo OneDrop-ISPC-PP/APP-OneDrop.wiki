@@ -1,7 +1,6 @@
-# Recursos y documentación correspondientes al proyecto desarrollado hasta el primer semestre de 2024.
-# Unificación de APP Mobile y Web - Fase final. 
+# Recursos y documentación correspondientes a todo el desarrollo del proyecto.
 
-## Trabajo en equipo
+### Trabajo en equipo
 
 :small_orange_diamond: **Tablero de Sprint Retrospectives de 2024 (Falta actualizar link)**
 
@@ -15,14 +14,14 @@ En éste [link](https://www.figma.com/file/ZfpverBXow4xSbDdRhk9jG/Retrospective-
 En éste [link](https://docs.google.com/document/d/1osBcaCYlugKHNrzTfUBZit3BKx4n_ulV/edit) pueden consultar el Documento de Especificación de requisitos de software de nuestra app.
 
 
-# APP Mobile
+## APP Mobile
 
-## Diagramas de clases y de casos de uso
+### Diagramas de clases y de casos de uso
 
 _*Se puede visualizar en el Anexo I del documento IEEE830*_
 
 
-## Diseño UX/UI 
+### Diseño UX/UI 
 
 :small_orange_diamond: **FigJam de UX/UI**
 
@@ -44,7 +43,7 @@ En este [link](https://drive.google.com/file/d/1oN7qcwKfRRAk2HpRAKRL-ml3Zgyir0a0
 _*Si en ésta oportunidad el video no tiene audio, fue porque nos concentramos en probar y mostrar la navegación por todas las activities y no era requisito que fuera comentado.*_
 
 
-## Bases de Datos
+### Bases de Datos
 
 _*Migramos los modelos originales de Lucidchart a Figma para facilitar su visualización. También se puede visualizar en el Anexo III del documento IEEE830*_
 
@@ -64,14 +63,14 @@ Este año, al unir el funcionamiento de la web con la aplicacion movil, se decid
 Se puede acceder a una copia desde la carpeta BBDD del repositorio grupal. 
 
 
-# APP Web
+## APP Web
 
-## Diagramas de clases y de casos de uso
+### Diagramas de clases y de casos de uso
 
 _*Se puede visualizar en el Anexo I del documento IEEE830*_
 
 
-## Diseño UX/UI 
+### Diseño UX/UI 
 
 :small_orange_diamond: **FigJam de UX/UI**
 
@@ -91,7 +90,7 @@ En este [link](https://drive.google.com/file/d/1oN7qcwKfRRAk2HpRAKRL-ml3Zgyir0a0
 _*Si en ésta oportunidad el video no tiene audio, fue porque nos concentramos en probar y mostrar la navegación por todas las activities y no era requisito que fuera comentado.*_
 
 
-## Bases de Datos
+### Bases de Datos
 
 _*Migramos los modelos originales de Lucidchart a Figma para facilitar su visualización. También se puede visualizar en el Anexo III del documento IEEE830*_
 
@@ -112,7 +111,7 @@ Se puede acceder a una copia desde la carpeta BBDD del repositorio grupal.
 
 
 
-## Carpeta de DRIVE Grupal 2024
+### Carpeta de DRIVE Grupal 2024
 
 En este [link](https://drive.google.com/drive/folders/1mCOvBZbKLPgL9WWx5rXioQ-r4YIWykMJ) socializamos nuestra carpeta grupal de Google Drive, en donde se encuentra un copia de la documentación solicitada en cada Sprint. 
 
