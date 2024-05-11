@@ -120,3 +120,25 @@ Se hará hincapié en las mejoras de la web en este Sprint 1:
 
 Revisar pendientes de mejoras en Sprint 0, diagrama de uso y otros requerimientos
 
+# Sprint Planning - Sprint 1 - 2024
+### Reunión 03/05 | Maximiliano, Martín, Daniel, David, Daniela, Jimena, Elena
+
+Todos: 
+Práctica Profesionalizante:
+
+Se eligió a Jime como la Scrum Master de este Sprint
+
+Se socializaron requerimientos de Sprint 1 que tiene fecha de finalización el 15 de mayo de 2024
+Se releyeron #US y #TK en Github y se plantearon reacomodar las correspondientes a Web para el Sprint 1 y las de App para el Sprint 2
+
+Todos: pasarlas #US y #TK al Sprint correspondiente tanto en Github como en la plantilla Excel de Historias de Usuario en Drive (Product Backlog y Sprint Backlog)
+
+* Se hará hincapié en las mejoras de la web en este Sprint 1:
+* Creación dashboard administrador y usuario
+* Conectar login con backend
+* Corregir errores de formularios a partir de requerimientos
+* Mejorar estilos en sitio web (por ej. footer) - Diseño responsive
+* Crear botón para redireccionamiento del sitio web al link de descarga de la app
+
+### Todos: 
+Revisar pendientes de mejoras en Sprint 0, diagrama de uso y otros requerimientos
