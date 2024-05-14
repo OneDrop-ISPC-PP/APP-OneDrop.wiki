@@ -1,7 +1,3 @@
-
-
-![OneDrop (1)](https://github.com/OneDrop-ISPC-PP/APP-OneDrop/assets/106413627/c5877f31-873f-488e-8404-12e5cc32de66)
-
 ## One Drop se desarrolló como una aplicación web, durante 2022.
 ### Nuestro objetivo fue que las personas diabeticas puedan llevar un control, seguimiento y monitorización de su enfermedad para evitar complicaciones en su salud, pudiendo dejar registro de sus datos personales y médicos, y por otro lado que los prestadores médicos privados puedan acceder a los registros de los pacientes para detectar sus necesidades y ofrecer paquetes de servicios médicos personalizados.
 
