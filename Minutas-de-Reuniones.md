@@ -158,6 +158,6 @@ Jime hizo cambios en estilos de Front en la página de Inicio, Nosotros, Contact
 
 Próxima reunión: lunes 13 de mayo
 
-### Reunión 11/05 | Maximiliano, Martín, Daniel, David, Daniela, Jimena
+### Reunión 13/05 | Maximiliano, Martín, Daniel, David, Daniela, Jimena
 Revisar lo que queda de #US y #TK de Sprint 1 que vence el miércoles 15/05. 
 Actualizar IEEE380, diagrama entidad-relación y hacer retrospectiva.
