@@ -142,3 +142,22 @@ Todos: pasarlas #US y #TK al Sprint correspondiente tanto en Github como en la p
 
 ### Todos: 
 Revisar pendientes de mejoras en Sprint 0, diagrama de uso y otros requerimientos
+
+### Reunión 07/05 | Maximiliano, Martín, Daniel, David, Daniela, Jimena, Elena
+Se añadió una Us a Github para este Sprint: actualizar el dashboard del sitio web. 
+
+Próxima reunión: sábado 11 de mayo
+
+### Reunión 11/05 | Maximiliano, Martín, Daniel, David, Daniela, Jimena
+David añadirá “comorbilidad”; “objetivos de glucosa” “terapia de pastillas”, “tipo de glucómetro” y “tipo de sensor” a la app One Drop para unificarlos con las opciones actualmente desplegables en el sitio web
+En el sitio web falta agregar el Peso, que está presente en la app
+En Backend falta crear el endpoint para crear los pdf de exportación
+Se considerará quitar la opción de “Foto de análisis clínicos” de la app, edad porque está presente Fecha de Nacimiento 
+
+Jime hizo cambios en estilos de Front en la página de Inicio, Nosotros, Contacto, Formulario de Registros e Inicios de Sesión
+
+Próxima reunión: lunes 13 de mayo
+
+### Reunión 11/05 | Maximiliano, Martín, Daniel, David, Daniela, Jimena
+Revisar lo que queda de #US y #TK de Sprint 1 que vence el miércoles 15/05. 
+Actualizar IEEE380, diagrama entidad-relación y hacer retrospectiva.
