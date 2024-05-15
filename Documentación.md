@@ -2,9 +2,9 @@
 
 ## Trabajo en equipo
 
-:small_orange_diamond: **Tablero de Sprint Retrospectives de 2024 (Falta actualizar link)**
+:small_orange_diamond: **Tablero de Sprint Retrospectives de 2024**
 
-En éste [link](https://www.figma.com/file/ZfpverBXow4xSbDdRhk9jG/Retrospective-One-Drop-Mobile-App---2023?type=whiteboard&t=GH0mH0tprwb5LJAn-0) se puede acceder al Tablero de Sprint Retrospective del 2º semestre de 2023. Decidimos realizar Retrospectives cada 2 sprints.
+En éste [link](https://www.figma.com/board/ZfpverBXow4xSbDdRhk9jG/Retrospective-One-Drop-Mobile-App---2024?node-id=1208-1116&t=emKHrHP7j8mpNw4j-0) se puede acceder al Tablero de Sprint Retrospective del 1º semestre de 2024. Decidimos realizar Retrospectives cada 2 sprints.
 
 
 ## Documentación
