@@ -120,6 +120,8 @@ Se hará hincapié en las mejoras de la web en este Sprint 1:
 
 Revisar pendientes de mejoras en Sprint 0, diagrama de uso y otros requerimientos
 
+***
+
 # Sprint Planning - Sprint 1 - 2024
 ### Reunión 03/05 | Maximiliano, Martín, Daniel, David, Daniela, Jimena, Elena
 
@@ -148,6 +150,8 @@ Se añadió una Us a Github para este Sprint: actualizar el dashboard del sitio 
 
 Próxima reunión: sábado 11 de mayo
 
+***
+
 ### Reunión 11/05 | Maximiliano, Martín, Daniel, David, Daniela, Jimena
 David añadirá “comorbilidad”; “objetivos de glucosa” “terapia de pastillas”, “tipo de glucómetro” y “tipo de sensor” a la app One Drop para unificarlos con las opciones actualmente desplegables en el sitio web
 En el sitio web falta agregar el Peso, que está presente en la app
@@ -158,6 +162,14 @@ Jime hizo cambios en estilos de Front en la página de Inicio, Nosotros, Contact
 
 Próxima reunión: lunes 13 de mayo
 
+***
+
 ### Reunión 13/05 | Maximiliano, Martín, Daniel, David, Daniela, Jimena
 Revisar lo que queda de #US y #TK de Sprint 1 que vence el miércoles 15/05. 
 Actualizar IEEE380, diagrama entidad-relación y hacer retrospectiva.
+
+***
+
+# Sprint Retrospective 
+
+Disponible en [éste link.](https://www.figma.com/board/ZfpverBXow4xSbDdRhk9jG/Retrospective-One-Drop-Mobile-App---2024?node-id=0-1&t=YaER6jtFAYELo6w2-0) 
