@@ -14,6 +14,16 @@ En éste [link](https://www.figma.com/board/ZfpverBXow4xSbDdRhk9jG/Retrospective
 En éste [link](https://docs.google.com/document/d/1osBcaCYlugKHNrzTfUBZit3BKx4n_ulV/edit) pueden consultar el Documento de Especificación de requisitos de software de nuestra app.
 
 
+## Correspondiente al servidor
+:small_orange_diamond: **Lenguaje y framework**
+ Para la version "final" del producto se decidio migrar todo el servidor de Python-Django, usado inicialmente a Java con Spring, debido a que los integrantes del grupo teniamos mayor afinidad. Ademas, debido a cambios en los requerimientos, era necesario realizar algunos cambios centrales en la logica de negocio lo que implicaba grandes modificaciones. Es por estas razones que se determino que el mejor curso de accion era migrar todo a Java 17 con Spring 3. Este nuevo servidor comparte gran cantidad de endpoints con la version anterior, sin embargo se realizo un ordenamiento mejorado, teniendo en cuenta la por funcionalidad y tipo de recurso, para crear un backend mas robusto y escalable.
+
+:small_orange_diamond: **Base de datos**
+Respecto a las bases de datos, inicialmente, la version web usaba MySQL y la app mobile SQLite, pero al conectar la app mobile al backend, dejo de ser necesaria la base de datos en la aplicacion mobile en si, sino que tanto web como app se conectarian a la base de datos solo a travez del servidor, por lo que se elijio MySQL para tal cometido.
+
+:small_orange_diamond: **Seguridad**
+Sobre la seguridad del servidor, se uso Spring security, para la authenticacion y autorizacion de los usuarios, y se decidio por una arquitectura stateless usando Jason Web Tokens para asegurar los endpoints. Este framework permite una forma robusta de manejar usuarios, sus roles y contraseñas cifradas, pero a la vez nos permite adaptar los datos de los usuarios a la logica de negocio planeada por nuestro sistema, logrando una seguridad especificamente configurada para One Drop.
+
 
 
 ## Correspondiente a la Aplicación Mobile
