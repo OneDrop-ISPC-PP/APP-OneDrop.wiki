@@ -1,34 +1,22 @@
-# Recursos y documentación correspondientes a todo el desarrollo del proyecto.
+## Recursos y documentación correspondientes a todo el desarrollo del proyecto
 
-## Trabajo en equipo
+### :loudspeaker: Trabajo en equipo
 
 :small_orange_diamond: **Tablero de Sprint Retrospectives de 2024**
 
 En éste [link](https://www.figma.com/board/ZfpverBXow4xSbDdRhk9jG/Retrospective-One-Drop-Mobile-App---2024?node-id=1208-1116&t=emKHrHP7j8mpNw4j-0) se puede acceder al Tablero de Sprint Retrospective del 1º semestre de 2024. Decidimos realizar Retrospectives cada 2 sprints.
 
-
-## Documentación
+***
+### :loudspeaker: Documentación
 
 :small_orange_diamond: **Documento IEEE 830 correspondiente a TODO el proyecto**
 
 En éste [link](https://docs.google.com/document/d/1osBcaCYlugKHNrzTfUBZit3BKx4n_ulV/edit) pueden consultar el Documento de Especificación de requisitos de software de nuestra app.
 
+***
+### :loudspeaker: Correspondiente a la Aplicación Mobile
 
-## Correspondiente al servidor
-:small_orange_diamond: **Lenguaje y framework**
- Para la version "final" del producto se decidio migrar todo el servidor de Python-Django, usado inicialmente, a Java con Spring debido a que los integrantes del grupo teniamos mayor afinidad. Ademas, debido a cambios en los requerimientos, era necesario realizar algunas mutaciones en la parte central, en la logica de negocio, lo que implicaba grandes modificaciones. Es por estas razones que se determino que el mejor curso de accion era migrar todo a Java 17 con Spring 3. Este nuevo servidor comparte gran cantidad de endpoints con la version anterior, sin embargo se realizo un ordenamiento y segregacion, teniendo en cuenta la funcionalidad y tipo de recurso, para crear un backend mas robusto y escalable.
-
-:small_orange_diamond: **Base de datos**
-Respecto a las bases de datos, inicialmente, la version web usaba MySQL y la app mobile SQLite, pero al conectar la app mobile al backend, dejo de ser necesaria la base de datos en la aplicacion mobile en si, sino que tanto web como app se conectarian a la base de datos solo a travez del servidor, por lo que se elijio MySQL para tal cometido.
-
-:small_orange_diamond: **Seguridad**
-Sobre la seguridad del servidor, se uso Spring security, para la authenticacion y autorizacion de los usuarios, y se decidio por una arquitectura stateless usando Json Web Tokens para asegurar los endpoints. Esta arquitectura se basa en el envio y recepcion de Tokens, firmados por el servidor y con expiracion automatica. Este framework permite una forma robusta de manejar usuarios, sus roles y contraseñas cifradas, pero a la vez nos permite adaptar los datos de los usuarios a la logica de negocio planeada por nuestro sistema, logrando una seguridad especificamente configurada para One Drop. Tambien permitio aplicar el sistema de recuperacion de contraseñas de manera segura.
-
-
-
-## Correspondiente a la Aplicación Mobile
-
-### Diagramas de clases y de casos de uso
+### Diagramas de clases y de casos de uso**
 
 :small_orange_diamond: **Se puede visualizar en el Anexo I del documento IEEE830 en este [link](https://docs.google.com/document/d/1osBcaCYlugKHNrzTfUBZit3BKx4n_ulV/edit#heading=h.7lbpic2qsy3j)**
 
@@ -54,7 +42,6 @@ En este [link](https://www.figma.com/proto/dB58vhbAfMUcd69yFqaLMC/OneDrop-MOBILE
 En este [link](https://drive.google.com/file/d/1oN7qcwKfRRAk2HpRAKRL-ml3Zgyir0a0/view?usp=sharing) se puede ver una demo de la navegación y parte del código de la app. 
 _*Si en ésta oportunidad el video no tiene audio, fue porque nos concentramos en probar y mostrar la navegación por todas las activities y no era requisito que fuera comentado.*_
 
-
 ### Bases de Datos
 
 _*Migramos los modelos originales de Lucidchart a Figma para facilitar su visualización. También se puede visualizar en el Anexo III del documento IEEE830*_
@@ -72,9 +59,9 @@ En este [link](https://www.figma.com/file/KkkPGvnYyXotXuSsNcpnHi/MODELO-RELACION
 
 Este año, al unir el funcionamiento de la web con la aplicacion movil, se decidio mantener MySQL y descartar SQLite, debido a que la aplicacion movil dejara de almacenar en el dispositivo la informacion y ahora solo actuara como un cliente del servidor que correra MySQL.
 
+***
 
-
-## Correspondiente a la Aplicación Web
+### :loudspeaker: Correspondiente a la Aplicación Web
 
 ### Diagramas de clases y de casos de uso
 
@@ -102,7 +89,6 @@ En éste [link](https://www.figma.com/file/P8ddNqzvb3Y7mMRowuaC6e/Prototipado---
 
 (Pendiente de revision)
 
-
 ### Bases de Datos
 
 :small_orange_diamond: **Modelo Entidad-Relación**
@@ -117,9 +103,9 @@ En este [link](https://drive.google.com/file/d/1kkODCKq7C-7WWs0AnnCoSWb1JZMbY5b2
 
 [link](https://drive.google.com/file/d/1XX2zKCKEAPOxfeFws0gA4pG4ZjnlU4l3/view?usp=sharing)
 
+***
 
-
-## Carpeta de DRIVE Grupal 2024
+### :loudspeaker: Carpeta de DRIVE Grupal 2024
 
 En este [link](https://drive.google.com/drive/folders/1mCOvBZbKLPgL9WWx5rXioQ-r4YIWykMJ) socializamos nuestra carpeta grupal de Google Drive, en donde se encuentra un copia de la documentación solicitada en cada Sprint. 
 
