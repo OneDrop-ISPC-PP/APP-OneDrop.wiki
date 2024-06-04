@@ -1,1 +1,1 @@
-_Especificar en la sección de la Wiki, al menos un caso de Testing para la aplicación Web y otro para la App Móvil._
+:pushpin: En [éste link](https://docs.google.com/document/d/1zc3_HBMLgp5Kkg4rQNEpWtH899-6ryuQ/edit) se encuentran los Casos de Prueba de ambos sitios OneDrop Web y Mobile App # 
