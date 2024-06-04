@@ -172,4 +172,20 @@ Actualizar IEEE380, diagrama entidad-relación y hacer retrospectiva.
 
 # Sprint Retrospective 
 
-Disponible en [éste link.](https://www.figma.com/board/ZfpverBXow4xSbDdRhk9jG/Retrospective-One-Drop-Mobile-App---2024?node-id=0-1&t=YaER6jtFAYELo6w2-0) 
+Disponible en [éste link.](https://www.figma.com/board/ZfpverBXow4xSbDdRhk9jG/Retrospective-One-Drop-Mobile-App---2024?node-id=0-1&t=YaER6jtFAYELo6w2-0)
+
+
+***
+ # Sprint Planning - Sprint 2 
+### Minuta - Meet 23/05 - | Maximiliano, Martín, Daniel, David, Daniela, Jimena
+
+* David: App - Está en proceso de modificación los registros de glucemia, peso, tensión arterial.
+* Jime:  empezó a mejorar lo estético
+* Martín: Web - Corroborar que esté funcional el sitio web y terminar de integrar back end con Angular
+* Todos: analizar cómo incorporar el carrito de compras
+
+TECNOLOGÍA Y DESARROLLO: Todos leer el material y agregar al documento en el Drive
+
+(Resto en Whatapp - pasar...)
+
+ 
