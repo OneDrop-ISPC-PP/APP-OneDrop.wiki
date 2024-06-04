@@ -1,0 +1,1 @@
+_Especificar en la sección de la Wiki, al menos un caso de Testing para la aplicación Web y otro para la App Móvil._
