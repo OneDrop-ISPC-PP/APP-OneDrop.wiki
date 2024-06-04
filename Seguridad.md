@@ -1,0 +1,1 @@
+_Acá va el apartado de seguridad del Sprint 2_
