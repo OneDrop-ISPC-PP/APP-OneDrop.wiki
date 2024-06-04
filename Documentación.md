@@ -68,12 +68,9 @@ En este [link](https://www.figma.com/file/0f2UlsaGdyzMe3toTD9nGk/MODELO-ENTIDAD-
 En este [link](https://www.figma.com/file/KkkPGvnYyXotXuSsNcpnHi/MODELO-RELACIONAL-ONEDROP?type=design&mode=design&t=zyMNqu7FQs8BO0nC-1) se puede acceder al Design file. 
 
 :small_orange_diamond: **Script de la BBDD**
-
+[link](https://drive.google.com/file/d/1XX2zKCKEAPOxfeFws0gA4pG4ZjnlU4l3/view?usp=sharing)
 
 Este año, al unir el funcionamiento de la web con la aplicacion movil, se decidio mantener MySQL y descartar SQLite, debido a que la aplicacion movil dejara de almacenar en el dispositivo la informacion y ahora solo actuara como un cliente del servidor que correra MySQL.
-(falta agregar)
-Se puede acceder a una copia desde la carpeta Documentacion/Aplicacion_Mobile del repositorio grupal. 
-
 
 
 
@@ -118,8 +115,8 @@ En este [link](https://drive.google.com/file/d/1kkODCKq7C-7WWs0AnnCoSWb1JZMbY5b2
 
 :small_orange_diamond: **Script de la BBDD**
 
-Se puede acceder a una copia desde la carpeta Documentacion/Aplicacion_Web del repositorio grupal. 
-(falta agregar)
+[link](https://drive.google.com/file/d/1XX2zKCKEAPOxfeFws0gA4pG4ZjnlU4l3/view?usp=sharing)
+
 
 
 ## Carpeta de DRIVE Grupal 2024
