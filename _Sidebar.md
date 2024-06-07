@@ -5,3 +5,5 @@
 * [Testing](https://github.com/OneDrop-ISPC-PP/APP-OneDrop/wiki/Testing)
 * [Minutas de reuniones](https://github.com/OneDrop-ISPC-PP/APP-OneDrop/wiki/Minutas-de-Reuniones)
 * [Elevator Pitch - Emprendedurismo 2024](https://www.youtube.com/watch?v=SyPYU1abSrI)
+* [Modelo Business Model Generation (Canvas) y Lean Startup One Drop 2024] (https://docs.google.com/presentation/d/1fTEOxZGC3yAnOHcneeE10XsWC5sTnu3h/edit#slide=id.p1)
+* [Tecnología y Desarrollo - One Drop 2024] (https://drive.google.com/file/d/1V7jIiuwZhTaxwBUyFKy2bUe9V3_Ep3UP/view)
