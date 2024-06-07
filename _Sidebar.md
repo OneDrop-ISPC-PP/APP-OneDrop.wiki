@@ -4,3 +4,4 @@
 * [Seguridad](https://github.com/OneDrop-ISPC-PP/APP-OneDrop/wiki/Seguridad)
 * [Testing](https://github.com/OneDrop-ISPC-PP/APP-OneDrop/wiki/Testing)
 * [Minutas de reuniones](https://github.com/OneDrop-ISPC-PP/APP-OneDrop/wiki/Minutas-de-Reuniones)
+* [Elevator Pitch - Emprendedurismo 2024](https://github.com/OneDrop-ISPC-PP/APP-OneDrop/wiki/Minutas-de-Reuniones)
